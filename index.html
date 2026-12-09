@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Task Manager</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <header>
+      <h1>Student Task Manager</h1>
+      <p>Organize your study tasks easily!</p>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <h3 id="totalTasks">0</h3>
+        <p>Total Tasks</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="completedTasks">0</h3>
+        <p>Completed</p>
+      </div>
+      <div class="stat-card">
+        <h3 id="pendingTasks">0</h3>
+        <p>Pending</p>
+      </div>
+    </section>
+
+    <section class="task-form">
+      <h2>Add New Task</h2>
+
+      <form id="taskForm">
+        <input type="text" id="taskInput"
+          placeholder="Enter your task..." required>
+
+        <input type="date" id="taskDate" required>
+
+        <select id="taskPriority">
+          <option value="Low">Low Priority</option>
+          <option value="Medium" selected>Medium Priority</option>
+          <option value="High">High Priority</option>
+        </select>
+
+        <button type="submit" id="submitBtn">Add Task</button>
+      </form>
+    </section>
+
+    <section class="task-section">
+      <h2>My Tasks</h2>
+
+      <div class="filters">
+        <input type="text" id="searchInput"
+          placeholder="Search tasks...">
+
+        <select id="filterTasks">
+          <option value="All">All Tasks</option>
+          <option value="Pending">Pending</option>
+          <option value="Completed">Completed</option>
+        </select>
+      </div>
+
+      <div id="taskList"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
